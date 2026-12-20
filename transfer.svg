@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1068" height="162" viewBox="0 0 1068 162" role="img" aria-labelledby="title desc">
+<title id="title">Fuel Transfer API</title>
+<desc id="desc">DATABASE TRANSACTIONS. Fuel flows through a pipe connecting two storage tanks.</desc>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="1" y2=".23"><stop stop-color="#080f1d"/><stop offset=".64" stop-color="#0b1b34"/><stop offset="1" stop-color="#061225"/></linearGradient>
+ <radialGradient id="mist"><stop stop-color="#0e6cdb" stop-opacity=".29"/><stop offset="1" stop-color="#173f8d" stop-opacity="0"/></radialGradient>
+ <radialGradient id="spark"><stop stop-color="#efffff"/><stop offset=".22" stop-color="#87ecff" stop-opacity=".9"/><stop offset=".55" stop-color="#22a9ff" stop-opacity=".4"/><stop offset="1" stop-color="#007bff" stop-opacity="0"/></radialGradient>
+ <linearGradient id="hair"><stop stop-color="#3675d8"/><stop offset="1" stop-color="#306aff" stop-opacity="0"/></linearGradient>
+ <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".85" fill="#79c6ff" opacity=".32"/></pattern>
+ <linearGradient id="fades"><stop stop-color="#000"/><stop offset=".75" stop-color="#fff"/><stop offset="1" stop-color="#999"/></linearGradient>
+ <mask id="gridMask"><rect x="456" width="612" height="162" fill="url(#fades)"/></mask>
+ <linearGradient id="glint" x1=".18" y1="0" x2=".9" y2=".85"><stop stop-color="#edfcff"/><stop offset=".22" stop-color="#76ebff"/><stop offset=".56" stop-color="#268dff"/><stop offset="1" stop-color="#0942b1"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#519aff"/><stop offset=".36" stop-color="#68cdff"/><stop offset="1" stop-color="#2367d1"/></linearGradient>
+</defs>
+<rect width="1068" height="162" fill="url(#sky)"/>
+<ellipse cx="866" cy="81" rx="324" ry="188" fill="url(#mist)"/>
+<rect x="456" width="612" height="162" fill="url(#dots)" mask="url(#gridMask)"/>
+<g fill="none" stroke="#78bcff" opacity=".53"><path d="M648 26h11m-5.5-5.5v11M690 130h11m-5.5-5.5v11M1024 26h11m-5.5-5.5v11M1024 130h11m-5.5-5.5v11"/></g>
+<g transform="translate(46 34)">
+ <path d="M0 14 10 0h6L6 14zm13 0L23 0h6L19 14z" fill="#297dff"/>
+ <text x="42" y="13.2" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="17.5" font-weight="600" letter-spacing="2.4" fill="#91ceff">DATABASE TRANSACTIONS</text>
+</g>
+<text x="43" y="116" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="53" letter-spacing="-1.9" textLength="401" lengthAdjust="spacingAndGlyphs" fill="#f4f9ff">Fuel Transfer API</text>
+<g transform="translate(474 81)" stroke="#66bcff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M1 25 25 1M3 1H25V23"/></g>
+<defs>
+  <linearGradient id="glass"><stop stop-color="#143564"/><stop offset=".18" stop-color="#235187"/><stop offset=".48" stop-color="#10365f"/><stop offset=".9" stop-color="#081d3b"/><stop offset="1" stop-color="#2462ad"/></linearGradient>
+  <linearGradient id="liquid"><stop stop-color="#1563d4"/><stop offset=".2" stop-color="#309fff"/><stop offset=".6" stop-color="#0c61da"/><stop offset="1" stop-color="#003595"/></linearGradient>
+  <linearGradient id="surface" x2=".4" y2="1"><stop stop-color="#0f86ff"/><stop offset=".9" stop-color="#57dbff"/></linearGradient>
+</defs>
+<style>
+@keyframes stream{from{stroke-dashoffset:0}to{stroke-dashoffset:-94}}
+@media (prefers-reduced-motion:no-preference){.flow{animation:stream 3.2s linear infinite}}
+</style>
+<g stroke="#6fbaff" fill="none" opacity=".19" mask="url(#gridMask)"><path d="M540 159l126-73 M740 159l-126-73"/><path d="M580 159l126-73 M780 159l-126-73"/><path d="M620 159l126-73 M820 159l-126-73"/><path d="M660 159l126-73 M860 159l-126-73"/><path d="M700 159l126-73 M900 159l-126-73"/><path d="M740 159l126-73 M940 159l-126-73"/><path d="M780 159l126-73 M980 159l-126-73"/><path d="M820 159l126-73 M1020 159l-126-73"/><path d="M860 159l126-73 M1060 159l-126-73"/><path d="M900 159l126-73 M1100 159l-126-73"/><path d="M940 159l126-73 M1140 159l-126-73"/></g>
+<g transform="translate(750 26)">
+    <ellipse cx="0" cy="99" rx="60" ry="19" stroke="#2364ac" stroke-width="1.3" fill="#06152d" opacity=".83"/>
+    <path d="M-51 0V95A51 14 0 0 0 51 95V0" fill="url(#glass)" stroke="#6db7ff" stroke-width="1.65"/>
+    <path d="M-47 32A47 12 0 0 0 47 32V92A47 12 0 0 1 -47 92Z" fill="url(#liquid)" opacity=".88"/>
+    <ellipse cy="32" rx="47" ry="12" fill="url(#surface)" stroke="#89ecff" stroke-width="1.65"/>
+    <path d="M-51 78A51 14 0 0 0 51 78M-51 13A51 14 0 0 0 51 13" fill="none" stroke="#478de4" stroke-width="1.2"/>
+    <ellipse rx="51" ry="14" stroke="#a9e5ff" fill="#153c75" stroke-width="1.7"/>
+    <ellipse rx="44" ry="10" fill="#0f2b54" stroke="#4992de" stroke-width="1"/>
+    <ellipse rx="16" ry="4" fill="#244d8b" stroke="#7dc9ff" stroke-width="1.2"/>
+    <path d="M-38 10V101 M-33 11V102 M37 10V101" stroke="#bcf1ff" stroke-opacity=".24" stroke-width="2" fill="none"/>
+    <path d="M-20 27h11M-20 36h6M-20 45h6M-20 54h11M-20 63h6M-20 72h6M-20 81h11" stroke="#ccefff" stroke-width="1.45" />
+  </g>
+<g transform="translate(960 26)">
+    <ellipse cx="0" cy="99" rx="60" ry="19" stroke="#2364ac" stroke-width="1.3" fill="#06152d" opacity=".83"/>
+    <path d="M-51 0V95A51 14 0 0 0 51 95V0" fill="url(#glass)" stroke="#6db7ff" stroke-width="1.65"/>
+    <path d="M-47 64A47 12 0 0 0 47 64V92A47 12 0 0 1 -47 92Z" fill="url(#liquid)" opacity=".88"/>
+    <ellipse cy="64" rx="47" ry="12" fill="url(#surface)" stroke="#89ecff" stroke-width="1.65"/>
+    <path d="M-51 78A51 14 0 0 0 51 78M-51 13A51 14 0 0 0 51 13" fill="none" stroke="#478de4" stroke-width="1.2"/>
+    <ellipse rx="51" ry="14" stroke="#a9e5ff" fill="#153c75" stroke-width="1.7"/>
+    <ellipse rx="44" ry="10" fill="#0f2b54" stroke="#4992de" stroke-width="1"/>
+    <ellipse rx="16" ry="4" fill="#244d8b" stroke="#7dc9ff" stroke-width="1.2"/>
+    <path d="M-38 10V101 M-33 11V102 M37 10V101" stroke="#bcf1ff" stroke-opacity=".24" stroke-width="2" fill="none"/>
+    <path d="M-20 27h11M-20 36h6M-20 45h6M-20 54h11M-20 63h6M-20 72h6M-20 81h11" stroke="#ccefff" stroke-width="1.45" />
+  </g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M801 90H909" stroke="#041629" stroke-width="13"/>
+ <path d="M801 90H909" stroke="#548cd7" stroke-width="9"/>
+ <path d="M801 90H909" stroke="#072345" stroke-width="6"/>
+ <path d="M801 90H909" stroke="#3dceff" stroke-width="5" opacity=".48" stroke-dasharray="22 25" class="flow"/>
+ <path d="M801 90H909" stroke="#c3f9ff" stroke-width="1.8" stroke-dasharray="22 25" class="flow"/>
+ <path d="M809 81v17M902 81v17" stroke="#84d7ff" stroke-width="3"/>
+ <path d="M838 59H872M859 47l13 12-13 12" stroke="#9fe7ff" stroke-width="3.1"/>
+</g><g transform="translate(711 56)"><circle r="12" fill="url(#spark)"/><path fill="#dbfbff" d="M0 -6 1.02 -1.0499999999999998 5.1 0 1.02 1.0499999999999998 0 6 -1.02 1.0499999999999998 -5.1 0 -1.02 -1.0499999999999998Z"/></g><g transform="translate(991 106)"><circle r="9.6" fill="url(#spark)"/><path fill="#dbfbff" d="M0 -4.8 0.8160000000000001 -0.84 4.08 0 0.8160000000000001 0.84 0 4.8 -0.8160000000000001 0.84 -4.08 0 -0.8160000000000001 -0.84Z"/></g>
+</svg>
